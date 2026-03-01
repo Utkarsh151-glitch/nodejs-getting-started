@@ -1,0 +1,9 @@
+{
+  "createdAt": "2026-03-01T16:58:30.166Z",
+  "entries": [
+    {
+      "filePath": "package.json",
+      "originalContent": "{\n  \"name\": \"nodejs-getting-started\",\n  \"private\": true,\n  \"description\": \"A sample Node.js app using Express\",\n  \"engines\": {\n    \"node\": \"20.x || 22.x || 24.x\"\n  },\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"start\": \"node index.js\",\n    \"test\": \"jest\",\n    \"build\": \"npm run start\"\n  },\n  \"dependencies\": {\n    \"ejs\": \"^4.0.1\",\n    \"express\": \"^5.2.1\"\n  },\n  \"devDependencies\": {\n    \"jest\": \"^30.2.0\"\n  },\n  \"repository\": {\n    \"type\": \"git\",\n    \"url\": \"https://github.com/heroku/nodejs-getting-started\"\n  },\n  \"keywords\": [\n    \"node\",\n    \"heroku\",\n    \"express\"\n  ],\n  \"license\": \"MIT\"\n}\n"
+    }
+  ]
+}
